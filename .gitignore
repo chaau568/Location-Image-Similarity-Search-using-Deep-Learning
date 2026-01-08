@@ -1,0 +1,15 @@
+# ML models & indexes
+model/*.h5
+model/*.ann
+model/*.pkl
+
+# Dataset
+data/images/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
