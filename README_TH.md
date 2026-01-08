@@ -67,6 +67,14 @@
 
 ---
 
+---
+
+## Model & Index Files
+
+**เนื่องจากข้อจำกัดด้านขนาดไฟล์ของ GitHub โมเดลที่ฝึกฝนแล้วและดัชนี Annoy จึงไม่รวมอยู่ในไฟล์นี้**
+
+---
+
 ## My Responsibility
 
 โปรเจกต์นี้พัฒนาขึ้นโดยตัวผมเองและเพื่อน บทบาทของผมคือ:
@@ -128,10 +136,30 @@ https://drive.google.com/drive/folders/10_MmTWNiNY81fLH78lN4eYfb6XS6R5dE?usp=sha
 
 ```text
 data/images/
+```
 
-2. Install Libraries
-pip install -r requirements.txt
+2.Download Model, Annoy and Index
+โปรดดาวน์โหลด model, annoy และ index ด้วยตนเองจาก Google Drive:
 
-3. Run Streamlit
-streamlit run app.py
+- model_cnn.h5
+- image_features_GAP.ann
+- image_meta_GAP_fixed.pkl
+
+**Google Drive Link:**
+https://drive.google.com/drive/folders/1eO2PMM0iNVTy_qV6btve_xrL0v6Jvjac?usp=sharing
+
+หลังจากดาวน์โหลดเสร็จแล้ว ให้แตกไฟล์รูปภาพลงในไดเร็กทอรีต่อไปนี้:
+
+```text
+model/
+```
+
+3. Install Libraries
+   pip install -r requirements.txt
+
+4. Run Streamlit
+   streamlit run app.py
+
+```
+
 ```
