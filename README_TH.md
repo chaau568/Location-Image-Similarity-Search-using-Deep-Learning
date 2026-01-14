@@ -1,4 +1,4 @@
-# Location Image Similarity Search using Machine Learning
+# Location Image Similarity Search using Deep Learning
 
 โปรเจกต์นี้เป็นแอปพลิเคชันบนเว็บ Streamlit ในพื้นที่ ซึ่งช่วยให้ผู้ใช้สามารถอัปโหลดรูปภาพและค้นหา **สถานที่ที่คล้ายคลึงกันมากที่สุด** โดยพิจารณาจากความคล้ายคลึงทางภาพโดยใช้โมเดลการเรียนรู้เชิงลึก
 
