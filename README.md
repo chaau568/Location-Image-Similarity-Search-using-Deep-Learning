@@ -1,4 +1,4 @@
-# Location Image Similarity Search using Machine Learning
+# Location Image Similarity Search using Deep Learning
 
 This project is a local Streamlit web application that allows users to upload an image and find the **most similar locations** based on visual similarity using a deep learning model.
 
